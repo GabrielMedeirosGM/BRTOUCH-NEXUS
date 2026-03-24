@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS idx_itens_empresa_sku ON public.itens (empresa_id, sku_item);

@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* LIGHT — dia / desktop admin */
+    --background: 210 40% 98%;        /* #F8FAFC */
+    --foreground: 214 62% 11%;        /* #0A1628 */
+
+    --card: 0 0% 100%;                /* #FFFFFF */
+    --card-foreground: 214 62% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 62% 11%;
+
+    --primary: 178 100% 20.8%;        /* #006A67 */
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 176 52% 65.5%;   /* #7CD8D4 */
+    --primary-dark: 178 100% 18.4%;   /* #005E5C */
+
+    --secondary: 215 16% 47%;         /* #64748B */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 176 33% 96%;             /* #F0F9F9 */
+    --muted-foreground: 215 16% 47%;  /* #64748B */
+
+    --accent: 176 52% 65.5%;          /* #7CD8D4 */
+    --accent-foreground: 178 100% 20.8%;
+
+    --destructive: 0 72% 51%;         /* #DC2626 */
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 32 95% 44%;            /* #D97706 */
+    --warning-foreground: 0 0% 100%;
+
+    --success: 142 72% 29%;           /* #16A34A */
+    --success-foreground: 0 0% 100%;
+
+    --info: 199 89% 48%;              /* #0EA5E9 */
+    --info-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;            /* #E2E8F0 */
+    --input: 214 32% 91%;
+    --ring: 178 100% 20.8%;
+
+    --radius: 0.75rem;
+
+    --surface: 210 40% 98%;           /* #F8FAFC */
+    --surface-container-low: 176 33% 96%;  /* #F0F9F9 */
+    --surface-container-lowest: 0 0% 100%;
+    --surface-container-high: 214 32% 91%; /* #E2E8F0 */
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 16% 47%;
+    --sidebar-primary: 178 100% 20.8%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 176 33% 96%;
+    --sidebar-accent-foreground: 178 100% 20.8%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 178 100% 20.8%;
+  }
+
+  .dark {
+    /* DARK — noite / uso em campo */
+    --background: 214 60% 10%;        /* #0A1628 */
+    --foreground: 204 100% 97%;       /* #F0F9FF */
+
+    --card: 213 49% 13%;              /* #0F1E35 */
+    --card-foreground: 204 100% 97%;
+
+    --popover: 213 49% 13%;
+    --popover-foreground: 204 100% 97%;
+
+    --primary: 178 100% 20.8%;        /* #006A67 */
+    --primary-foreground: 204 100% 97%;
+    --primary-light: 176 52% 65.5%;   /* #7CD8D4 */
+    --primary-dark: 178 100% 18.4%;
+
+    --secondary: 215 20% 65%;         /* #94A3B8 */
+    --secondary-foreground: 214 60% 10%;
+
+    --muted: 212 42% 18%;             /* #1A2D47 */
+    --muted-foreground: 215 20% 65%;  /* #94A3B8 */
+
+    --accent: 212 42% 18%;
+    --accent-foreground: 204 100% 97%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 32 95% 44%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 142 72% 29%;
+    --success-foreground: 0 0% 100%;
+
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 210 50% 22%;            /* #1E3A5F */
+    --input: 212 42% 18%;
+    --ring: 176 52% 65.5%;
+
+    --surface: 213 49% 13%;
+    --surface-container-low: 214 60% 10%;
+    --surface-container-lowest: 214 70% 8%;
+    --surface-container-high: 212 42% 18%;
+
+    --sidebar-background: 214 60% 10%;
+    --sidebar-foreground: 215 20% 65%;
+    --sidebar-primary: 176 52% 65.5%;
+    --sidebar-primary-foreground: 214 60% 10%;
+    --sidebar-accent: 212 42% 18%;
+    --sidebar-accent-foreground: 204 100% 97%;
+    --sidebar-border: 210 50% 22%;
+    --sidebar-ring: 176 52% 65.5%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .text-label {
+    @apply text-xs font-semibold uppercase tracking-widest font-body;
+  }
+}
